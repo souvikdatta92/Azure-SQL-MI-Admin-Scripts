@@ -1,0 +1,21 @@
+﻿# Query results and exports (can contain real database and server data)
+*.csv
+*.xlsx
+*.json
+*.bak
+*.bacpac
+exports/
+output/
+
+# Credentials and secrets
+*.pfx
+*.pem
+*.key
+*.env
+secrets/
+
+# Logs and editor files
+*.log
+.vscode/
+.idea/
+Thumbs.db
